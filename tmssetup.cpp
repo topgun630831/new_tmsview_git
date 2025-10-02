@@ -82,7 +82,7 @@ struct TMS_TAG_TAB FlowTagTab[4] = {
 /* 0 */{"",          "Analog", "유량적산",     "Tms",   "Value",      "R", "R32",      "",     "",        "TON", 0, "0"},
 /* 1 */{"_RATE",     "Analog", "순시유량",     "Tms",   "Flw00",      "R", "R32",      "",     "",        "M/S", 0, "0"},
 /* 2 */{"_COMM",     "Digital", "통신상태",   "Tms",   "Comm_Status", "R", "DIgital", "정상",  "통신이상", "",   0, "0"},
-/* 3 */{"_EQUIP_STS", "Analog", "유량계 상태", "Tms",   "Status", "R", "S32",     "",      "",       "",  0,"0"},
+/* 3 */{"_EQUIP_STS", "Analog", "유량계 상태", "System",   "Status", "R", "S32",     "",      "",       "",  0,"0"},
 };
 
 int ITEM_SELECT[12][25] = {
@@ -1865,7 +1865,7 @@ void TmsSetup::SensorSave(const TMS_ITEM_TAB *item, int max, int sensor, int *se
         }
         if(sensor == FLOW)
         {
-            if(select[i] == 0 || select[i] == 1 || select[i] == 4)
+            if(select[i] == 0 || select[i] == 1 || select[i] == 3 || select[i] == 4)
             {
                 driver = "System";
                 device = "internal";
@@ -1927,7 +1927,10 @@ void TmsSetup::SensorSave(const TMS_ITEM_TAB *item, int max, int sensor, int *se
                 name = QString("FLOW%1").arg(i+1);
                 name += FlowTagTab[j].suffix;
                 desc = QString("유량계%1 상태").arg(i+1);
-                device = QString("Flow%1").arg(i+1);
+                if(j == 3)      // _EQUIP_STS
+                    device = "internal";
+                else
+                    device = QString("Flow%1").arg(i+1);
                 float ratio = 1;
                 if(j == 0)
                     ratio = m_Ratio[i];
