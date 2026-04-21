@@ -2398,10 +2398,10 @@ void TmsSetup::on_MonitorPort_currentTextChanged(const QString &monitor)
         if(monitor != "사용안함")
         {
             ui->MonitorPortBaudrate->setEnabled(true);
-            QString str = QString("select Baudrate from Port where Name = '%1'").arg(monitor);
-            QSqlQuery query2(str);
-            if(query2.next())
-                ui->MonitorPortBaudrate->setCurrentText(query2.value(0).toString());
+//            QString str = QString("select Baudrate from Port where Name = '%1'").arg(monitor);
+//            QSqlQuery query2(str);
+//            if(query2.next())
+//                ui->MonitorPortBaudrate->setCurrentText(query2.value(0).toString());
         }
         else
             ui->MonitorPortBaudrate->setEnabled(false);
