@@ -50,9 +50,6 @@
         <file>images/setup_off.png</file>
         <file>images/history_off.png</file>
         <file>images/comm_off.png</file>
-        <file>images/comm_error.png</file>
-        <file>images/comm_normal.png</file>
-        <file>images/점검중.png</file>
         <file>images/radiobutton_checked.png</file>
         <file>images/radiobutton_normal.png</file>
         <file>images/checkbox_checked.png</file>
@@ -61,5 +58,26 @@
         <file>images/checkbox_normal_dis.png</file>
         <file>images/background.png</file>
         <file>images/door_off.png</file>
+        <file>images/comm_normal.png</file>
+        <file>images/점검중.png</file>
+        <file>images/comm_error.png</file>
+        <file>images/sts_교정중.png</file>
+        <file>images/sts_동작불량.png</file>
+        <file>images/sts_유량없음.png</file>
+        <file>images/sts_일시정지.png</file>
+        <file>images/sts_점검중.png</file>
+        <file>images/sts_정상.png</file>
+        <file>images/sts_통신불량.png</file>
+        <file>images/btn_bod.png</file>
+        <file>images/btn_cod.png</file>
+        <file>images/btn_ph.png</file>
+        <file>images/btn_ss.png</file>
+        <file>images/btn_tn.png</file>
+        <file>images/btn_toc.png</file>
+        <file>images/btn_tp.png</file>
+        <file>images/btn_수동채수.png</file>
+        <file>images/btn_유량계.png</file>
+        <file>images/btn_채수기.png</file>
+        <file>images/btn_tox.png</file>
     </qresource>
 </RCC>

@@ -71,7 +71,10 @@ private:
     QTimer              m_TimerStarter;
     QTimer              m_TimerClose;
     QImage      m_imgBackGround;
+    QImage      m_imgLog;
+    int         m_LogXpos;
 //    QImage      m_Box;
+    QPixmap     m_stsPixmap[7];
     QPushButton *m_Button[7];
     QLCDNumber  *Value[7];
     QLabel      *Unit[7];

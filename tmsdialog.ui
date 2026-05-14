@@ -739,7 +739,7 @@
     <rect>
      <x>590</x>
      <y>224</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -782,7 +782,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -806,7 +809,7 @@
     <rect>
      <x>1150</x>
      <y>224</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -849,7 +852,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -873,7 +879,7 @@
     <rect>
      <x>1720</x>
      <y>224</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -916,7 +922,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -940,7 +949,7 @@
     <rect>
      <x>590</x>
      <y>529</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -983,7 +992,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -1007,7 +1019,7 @@
     <rect>
      <x>1150</x>
      <y>529</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -1050,7 +1062,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -1074,7 +1089,7 @@
     <rect>
      <x>1720</x>
      <y>529</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -1117,7 +1132,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -1141,7 +1159,7 @@
     <rect>
      <x>470</x>
      <y>310</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1185,7 +1203,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1203,7 +1221,7 @@
     <rect>
      <x>470</x>
      <y>360</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1247,7 +1265,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1265,7 +1283,7 @@
     <rect>
      <x>1036</x>
      <y>360</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1309,7 +1327,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1327,7 +1345,7 @@
     <rect>
      <x>1036</x>
      <y>310</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1371,7 +1389,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1389,7 +1407,7 @@
     <rect>
      <x>1602</x>
      <y>360</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1433,7 +1451,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1451,7 +1469,7 @@
     <rect>
      <x>1602</x>
      <y>310</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1495,7 +1513,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1513,7 +1531,7 @@
     <rect>
      <x>470</x>
      <y>620</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1557,7 +1575,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1575,7 +1593,7 @@
     <rect>
      <x>470</x>
      <y>670</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1619,7 +1637,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1637,7 +1655,7 @@
     <rect>
      <x>1036</x>
      <y>670</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1681,7 +1699,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1699,7 +1717,7 @@
     <rect>
      <x>1036</x>
      <y>620</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1743,7 +1761,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>12</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1761,7 +1779,7 @@
     <rect>
      <x>1602</x>
      <y>620</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1805,7 +1823,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1823,7 +1841,7 @@
     <rect>
      <x>1602</x>
      <y>670</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1867,7 +1885,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1885,7 +1903,7 @@
     <rect>
      <x>470</x>
      <y>920</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1929,7 +1947,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>12</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -1947,7 +1965,7 @@
     <rect>
      <x>470</x>
      <y>970</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -1991,7 +2009,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>12</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -2074,7 +2092,7 @@
     <rect>
      <x>590</x>
      <y>834</y>
-     <width>40</width>
+     <width>60</width>
      <height>70</height>
     </rect>
    </property>
@@ -2117,7 +2135,10 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>12</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>16</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="styleSheet">
@@ -2448,7 +2469,7 @@
     <rect>
      <x>238</x>
      <y>160</y>
-     <width>152</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -2573,11 +2594,23 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>TN</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_tn.png</normaloff>:/images/btn_tn.png</iconset>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>160</width>
+     <height>80</height>
+    </size>
    </property>
    <property name="autoDefault">
     <bool>false</bool>
@@ -2591,7 +2624,7 @@
     <rect>
      <x>804</x>
      <y>160</y>
-     <width>152</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -2689,16 +2722,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>TP</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_tp.png</normaloff>:/images/btn_tp.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -2713,7 +2752,7 @@
     <rect>
      <x>1370</x>
      <y>160</y>
-     <width>152</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -2811,16 +2850,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>TOC</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_toc.png</normaloff>:/images/btn_toc.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -2835,7 +2880,7 @@
     <rect>
      <x>238</x>
      <y>457</y>
-     <width>160</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -2933,16 +2978,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>PH</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_ph.png</normaloff>:/images/btn_ph.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -2957,7 +3008,7 @@
     <rect>
      <x>804</x>
      <y>457</y>
-     <width>160</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -3055,16 +3106,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>SS</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_ss.png</normaloff>:/images/btn_ss.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -3079,7 +3136,7 @@
     <rect>
      <x>1370</x>
      <y>457</y>
-     <width>160</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -3177,16 +3234,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>COD</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_cod.png</normaloff>:/images/btn_cod.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -3199,9 +3262,9 @@
   <widget class="QLabel" name="Version">
    <property name="geometry">
     <rect>
-     <x>1700</x>
+     <x>1690</x>
      <y>35</y>
-     <width>191</width>
+     <width>220</width>
      <height>50</height>
     </rect>
    </property>
@@ -3244,7 +3307,8 @@
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <family>나눔고딕코딩</family>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="text">
@@ -3303,7 +3367,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>15</pointsize>
     </font>
    </property>
    <property name="text">
@@ -3362,7 +3426,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>15</pointsize>
     </font>
    </property>
    <property name="text">
@@ -3448,19 +3512,23 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
     <string notr="true">background: url(:/images/background2.png)</string>
    </property>
    <property name="text">
-    <string>수동채수</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_수동채수.png</normaloff>:/images/btn_수동채수.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>221</width>
+     <height>75</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -3485,9 +3553,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3496,9 +3564,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3519,7 +3587,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3544,9 +3614,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3555,9 +3625,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3578,7 +3648,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3603,9 +3675,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3614,9 +3686,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3637,7 +3709,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3662,9 +3736,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3673,9 +3747,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3696,7 +3770,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3721,9 +3797,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3732,9 +3808,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3755,7 +3831,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3780,9 +3858,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3791,9 +3869,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3814,7 +3892,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3839,9 +3919,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3850,9 +3930,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3873,7 +3953,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3898,9 +3980,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3909,9 +3991,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3932,7 +4014,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -3957,9 +4041,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3968,9 +4052,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -3991,7 +4075,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4016,9 +4102,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4027,9 +4113,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4050,7 +4136,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4075,9 +4163,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4086,9 +4174,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4109,7 +4197,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4134,9 +4224,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4145,9 +4235,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4168,7 +4258,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4193,9 +4285,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4204,9 +4296,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4227,7 +4319,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4252,9 +4346,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4263,9 +4357,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4286,7 +4380,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4301,7 +4397,7 @@
     <rect>
      <x>1370</x>
      <y>768</y>
-     <width>160</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -4399,16 +4495,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>40</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>채수기</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_채수기.png</normaloff>:/images/btn_채수기.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -4423,7 +4525,7 @@
     <rect>
      <x>238</x>
      <y>768</y>
-     <width>160</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -4521,16 +4623,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>50</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>BOD</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_bod.png</normaloff>:/images/btn_bod.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="flat">
@@ -4542,7 +4650,7 @@
     <rect>
      <x>804</x>
      <y>768</y>
-     <width>160</width>
+     <width>180</width>
      <height>60</height>
     </rect>
    </property>
@@ -4640,16 +4748,22 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>20</pointsize>
+     <pointsize>40</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
-    <string>유량계</string>
+    <string/>
+   </property>
+   <property name="icon">
+    <iconset resource="new_tmsview.qrc">
+     <normaloff>:/images/btn_유량계.png</normaloff>:/images/btn_유량계.png</iconset>
    </property>
    <property name="iconSize">
     <size>
-     <width>32</width>
-     <height>32</height>
+     <width>180</width>
+     <height>60</height>
     </size>
    </property>
    <property name="autoDefault">
@@ -4674,9 +4788,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4685,9 +4799,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4708,7 +4822,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4733,9 +4849,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4744,9 +4860,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4767,7 +4883,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4792,9 +4910,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4803,9 +4921,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -4826,7 +4944,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -4841,7 +4961,7 @@
     <rect>
      <x>1036</x>
      <y>980</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -4885,7 +5005,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -4903,7 +5023,7 @@
     <rect>
      <x>1036</x>
      <y>930</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -4947,7 +5067,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -4965,7 +5085,7 @@
     <rect>
      <x>1510</x>
      <y>930</y>
-     <width>90</width>
+     <width>120</width>
      <height>50</height>
     </rect>
    </property>
@@ -5009,7 +5129,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>12</pointsize>
+     <pointsize>15</pointsize>
     </font>
    </property>
    <property name="styleSheet">
@@ -5037,9 +5157,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5048,9 +5168,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5071,7 +5191,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -5096,9 +5218,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5107,9 +5229,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5130,7 +5252,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -5155,9 +5279,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5166,9 +5290,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5189,7 +5313,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -5214,9 +5340,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5225,9 +5351,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>192</red>
+         <green>192</green>
+         <blue>197</blue>
         </color>
        </brush>
       </colorrole>
@@ -5248,7 +5374,9 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
+     <weight>75</weight>
+     <bold>true</bold>
     </font>
    </property>
    <property name="text">
@@ -5273,9 +5401,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>218</red>
+         <green>222</green>
+         <blue>227</blue>
         </color>
        </brush>
       </colorrole>
@@ -5284,9 +5412,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>218</red>
+         <green>222</green>
+         <blue>227</blue>
         </color>
        </brush>
       </colorrole>
@@ -5307,7 +5435,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="text">
@@ -5332,9 +5460,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>218</red>
+         <green>222</green>
+         <blue>227</blue>
         </color>
        </brush>
       </colorrole>
@@ -5343,9 +5471,9 @@
       <colorrole role="WindowText">
        <brush brushstyle="SolidPattern">
         <color alpha="255">
-         <red>159</red>
-         <green>162</green>
-         <blue>166</blue>
+         <red>218</red>
+         <green>222</green>
+         <blue>227</blue>
         </color>
        </brush>
       </colorrole>
@@ -5366,7 +5494,7 @@
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>14</pointsize>
+     <pointsize>20</pointsize>
     </font>
    </property>
    <property name="text">

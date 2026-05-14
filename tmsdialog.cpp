@@ -176,31 +176,50 @@ TmsDialog::TmsDialog(QWidget *parent) :
             double ratioLogicalDPCMvsPPCMY = givenLogicalDotsPerCMY / calcPixelPerCMY;
             double ratioPhysicalDPCMvsPPCMX = givenPhysicalDotsPerCMX / calcPixelPerCMX;
             double ratioPhysicalDPCMvsPPCMY = givenPhysicalDotsPerCMY / calcPixelPerCMY;
-
-            qDebug() << "\n\nScreen: " << ii;
-            qDebug() << "Device Pixel Ratio: " << devicePixelRatio;
-            qDebug() << "Pixel in X-Direction: " << pixelValX;
-            qDebug() << "Pixel in Y-Direction: " << pixelValY;
-            qDebug() << "Physical Size X-Direction in CM: " << physicalSizeX_cm;
-            qDebug() << "Physical Size Y-Direction in CM: " << physicalSizeY_cm;
-            qDebug() << "Calculated Pixel Per CM in X-Direction: " << calcPixelPerCMX;
-            qDebug() << "Calculated Pixel Per CM in Y-Direction: " << calcPixelPerCMY;
-            qDebug() << "Qt Logical Dots Per CM in X-Direction: " << givenLogicalDotsPerCMX;
-            qDebug() << "Qt Logical Dots Per CM in Y-Direction: " << givenLogicalDotsPerCMY;
-            qDebug() << "Qt Logical Dots Per CM Average: " << givenLogicalDotsPerCM;
-            qDebug() << "Qt Physical Dots Per CM in X-Direction: " << givenPhysicalDotsPerCMX;
-            qDebug() << "Qt Physical Dots Per CM in Y-Direction: " << givenPhysicalDotsPerCMY;
-            qDebug() << "Qt Physical Dots Per CM Average: " << givenPhysicalDotsPerCM;
-            qDebug() << "Ratio of Logical Dots Per CM vs Pixel Per CM in X-Direction: " << ratioLogicalDPCMvsPPCMX;
-            qDebug() << "Ratio of Logical Dots Per CM vs Pixel Per CM in Y-Direction: " << ratioLogicalDPCMvsPPCMY;
-            qDebug() << "Ratio of Physical Dots Per CM vs Pixel Per CM in X-Direction: " << ratioPhysicalDPCMvsPPCMX;
-            qDebug() << "Ratio of Physical Dots Per CM vs Pixel Per CM in Y-Direction: " << ratioPhysicalDPCMvsPPCMY;
+            if(g_DebugDisplay)
+            {
+                qDebug() << "\n\nScreen: " << ii;
+                qDebug() << "Device Pixel Ratio: " << devicePixelRatio;
+                qDebug() << "Pixel in X-Direction: " << pixelValX;
+                qDebug() << "Pixel in Y-Direction: " << pixelValY;
+                qDebug() << "Physical Size X-Direction in CM: " << physicalSizeX_cm;
+                qDebug() << "Physical Size Y-Direction in CM: " << physicalSizeY_cm;
+                qDebug() << "Calculated Pixel Per CM in X-Direction: " << calcPixelPerCMX;
+                qDebug() << "Calculated Pixel Per CM in Y-Direction: " << calcPixelPerCMY;
+                qDebug() << "Qt Logical Dots Per CM in X-Direction: " << givenLogicalDotsPerCMX;
+                qDebug() << "Qt Logical Dots Per CM in Y-Direction: " << givenLogicalDotsPerCMY;
+                qDebug() << "Qt Logical Dots Per CM Average: " << givenLogicalDotsPerCM;
+                qDebug() << "Qt Physical Dots Per CM in X-Direction: " << givenPhysicalDotsPerCMX;
+                qDebug() << "Qt Physical Dots Per CM in Y-Direction: " << givenPhysicalDotsPerCMY;
+                qDebug() << "Qt Physical Dots Per CM Average: " << givenPhysicalDotsPerCM;
+                qDebug() << "Ratio of Logical Dots Per CM vs Pixel Per CM in X-Direction: " << ratioLogicalDPCMvsPPCMX;
+                qDebug() << "Ratio of Logical Dots Per CM vs Pixel Per CM in Y-Direction: " << ratioLogicalDPCMvsPPCMY;
+                qDebug() << "Ratio of Physical Dots Per CM vs Pixel Per CM in X-Direction: " << ratioPhysicalDPCMvsPPCMX;
+                qDebug() << "Ratio of Physical Dots Per CM vs Pixel Per CM in Y-Direction: " << ratioPhysicalDPCMvsPPCMY;
+            }
         }
     }
 
     DbLoad();
 
+    m_LogXpos = 0;
     m_imgBackGround.load(":/images/background.png");
+    if(m_imgLog.load("/app/logo/logo.png") == false)
+    {
+        qDebug() << "No logo file....";
+    }
+    else
+    {
+        if(m_imgLog.size().height() == 90 && m_imgLog.size().width() <= 1000 && m_imgLog.size().width() >= 500)
+        {
+            m_LogXpos = 558 + ((1004-m_imgLog.size().width())/2);
+        }
+        else
+        {
+            QString str = QString("Logo file size error width(%1), height(%2)").arg(m_imgLog.size().width()).arg(m_imgLog.size().height());
+            qDebug() <<  str;
+        }
+    }
 //    m_Box.load(":/images/box.png");
     m_SamplerDoorOn.load(":/images/sampler_open.png");
     m_SamplerDoorOff.load(":/images/sampler_close.png");
@@ -220,6 +239,13 @@ TmsDialog::TmsDialog(QWidget *parent) :
     m_CommOff.load(":/images/comm_normal.png");
     g_pTmsDlg = this;
 
+    m_stsPixmap[0].load(":/images/sts_정상.png");
+    m_stsPixmap[1].load(":/images/sts_일시정지.png");
+    m_stsPixmap[2].load(":/images/sts_유량없음.png");
+    m_stsPixmap[3].load(":/images/sts_교정중.png");
+    m_stsPixmap[4].load(":/images/sts_점검중.png");
+    m_stsPixmap[5].load(":/images/sts_통신불량.png");
+    m_stsPixmap[6].load(":/images/sts_동작불량.png");
     CTag* pTag;
     QString sam = "SAM";
     for(int i = 0; i < TAG_MAX; i++)
@@ -902,7 +928,9 @@ void TmsDialog::valueDisplay(QString name, CTag *pTag, QString strVal)
         if(val < 0 && val >= 7)
             val = 0;
         //qDebug() << "Status:" << index << "," << TmsStatusText[val];
-        Status[index][1]->setText(TmsStatusText[val]);
+        //Status[index][1]->setText(TmsStatusText[val]);
+       // QPixmap pixmap(":/images/sampr_on.png");
+        Status[index][1]->setPixmap(m_stsPixmap[val]);
     }
     else
     if((index = EquipStsTagIndex(name)) >= 0)
@@ -911,7 +939,8 @@ void TmsDialog::valueDisplay(QString name, CTag *pTag, QString strVal)
         if(val < 0 && val >= 7)
             val = 0;
         //qDebug() << "EquipStatus:" << index << "," << TmsStatusText[val];
-        Status[index][0]->setText(TmsStatusText[val]);
+        //Status[index][0]->setText(TmsStatusText[val]);
+        Status[index][0]->setPixmap(m_stsPixmap[val]);
     }
     else
     if((index = CommTagIndex(name)) >= 0)
@@ -1191,6 +1220,10 @@ void TmsDialog::paintEvent(QPaintEvent*)
     QString str;
 
     p.drawImage(0,0,m_imgBackGround);
+    if(m_LogXpos != 0)
+    {
+        p.drawImage(m_LogXpos,5,m_imgLog);
+    }
 
     if(m_bInitOk == false)
         return;
@@ -1262,7 +1295,7 @@ void TmsDialog::paintEvent(QPaintEvent*)
             p.drawImage(20, 1010, m_FMROff);
     }
 
-    int x = 638;
+    int x = 620;
     int y = 158;
     for(int i = 0; i < 9; i++)
     {
@@ -1278,18 +1311,18 @@ void TmsDialog::paintEvent(QPaintEvent*)
             if((pTag = FindTagObject(TmsCheckTag[i])) != NULL)
             {
                 if(pTag->getValue() == 1)
-                    p.drawImage(x-120, y, m_Check);
+                    p.drawImage(x-130, y, m_Check);
             }
         }
         if(i == 2)
         {
-            x = 638;
+            x = 620;
             y += 305;
         }
         else
         if(i == 5)
         {
-            x = 638;
+            x = 620;
             y += 305;
         }
         else
