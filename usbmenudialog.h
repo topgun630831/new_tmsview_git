@@ -22,6 +22,10 @@ private slots:
 
     void on_Setup_clicked();
 
+    void on_Logo_copy_clicked();
+
+    void on_Logo_remove_clicked();
+
 private:
     Ui::UsbMenuDialog *ui;
     void	paintEvent(QPaintEvent*);

@@ -78,11 +78,13 @@ struct TMS_TAG_TAB TagTab[38] = {
 /* 36*/{"TMS_FATAL",      "String","오류 메시지",           "System",   "",      "R", "Text",   "",      "",      "",0, ""},
 /* 37*/{"IO_POWER",      "Digital","IO전원 상태",    "System",   "di7",      "R", "Digital", "정상",     "비정상",      "",0, "0"},
        };
-struct TMS_TAG_TAB FlowTagTab[4] = {
+struct TMS_TAG_TAB FlowTagTab[6] = {
 /* 0 */{"",          "Analog", "유량적산",     "Tms",   "Value",      "R", "R32",      "",     "",        "TON", 0, "0"},
 /* 1 */{"_RATE",     "Analog", "순시유량",     "Tms",   "Flw00",      "R", "R32",      "",     "",        "M/S", 0, "0"},
 /* 2 */{"_COMM",     "Digital", "통신상태",   "Tms",   "Comm_Status", "R", "DIgital", "정상",  "통신이상", "",   0, "0"},
-/* 3 */{"_EQUIP_STS", "Analog", "유량계 상태", "System",   "Status", "R", "S32",     "",      "",       "",  0,"0"},
+/* 3 */{"_EQUIP_STS", "Analog", "유량계 상태", "Tms",   "Status", "R", "S32",     "",      "",       "",  0,"0"},
+/* 4 */{"_INFO",      "String", "부가정보",    "Tms",    "Info",        "R","Text",  "", "",    "",  0, ""},
+/* 5 */{"_TIME",      "String", "시간",       "Tms",    "Time",        "R","Text",  "", "",    "",  0, ""},
 };
 
 int ITEM_SELECT[12][25] = {
@@ -94,7 +96,7 @@ int ITEM_SELECT[12][25] = {
 /* COD     */    {0,1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,17,18,19,20},
 /* BOD     */    {0,1,2,3,4,5,6,7,8,9,11,13,14,17,18,19,20},
 // TOX         {0,1,2,3,4,5,6,7,8,9,11,13,14,17,18,19,20},
-/* FLOW    */    {0,1,2,3,4,6,7,29,35},
+/* FLOW    */    {0,1,2,3,4,6,29,35},
 /* SAMPLER */    {21,22,1,2,4,5,23,24,6,34},
 /* 구형     */    {0,1,2,3,4,5,6,7,13,14,15,16,17,18,19},
 /* SS 수온포함 */  {0,1,2,3,4,5,6,7,8,9,10,13,15,14,16,17,18,19,20},
@@ -149,7 +151,7 @@ int ITEM_MAX[12] = {
     /* SS      */    18,
     /* COD     */    20,
     /* BOD/TOX     */    17,
-    /* FLOW    */    9,
+    /* FLOW    */    8,
     /* SAMPLER */    10,
     /* 구형     */    15,
     /* SS 수온포함  */ 19,
@@ -1865,7 +1867,7 @@ void TmsSetup::SensorSave(const TMS_ITEM_TAB *item, int max, int sensor, int *se
         }
         if(sensor == FLOW)
         {
-            if(select[i] == 0 || select[i] == 1 || select[i] == 3 || select[i] == 4)
+            if(select[i] == 0 || select[i] == 1 || select[i] == 3 || select[i] == 4 || select[i] == 6)
             {
                 driver = "System";
                 device = "internal";
@@ -1917,7 +1919,7 @@ void TmsSetup::SensorSave(const TMS_ITEM_TAB *item, int max, int sensor, int *se
         QString desc;
         for(int i = 0; i < m_nFlowNum; i++)
         {
-            for(int j = 0; j < 4; j++)
+            for(int j = 0; j < 6; j++)
             {
                 int round = item->RoundUp;
                 if(j == 1 && m_bFlowRate[i] == false)
@@ -1926,10 +1928,10 @@ void TmsSetup::SensorSave(const TMS_ITEM_TAB *item, int max, int sensor, int *se
                     round = 2;
                 name = QString("FLOW%1").arg(i+1);
                 name += FlowTagTab[j].suffix;
-                desc = QString("유량계%1 상태").arg(i+1);
-                if(j == 3)      // _EQUIP_STS
-                    device = "internal";
-                else
+                desc = QString("유량계%1 %2").arg(i+1).arg(FlowTagTab[j].Desc);
+// 2026.05.15 정차장 요청  if(j == 3)      // _EQUIP_STS
+//                    device = "internal";
+//                else
                     device = QString("Flow%1").arg(i+1);
                 float ratio = 1;
                 if(j == 0)

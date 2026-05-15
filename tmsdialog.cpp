@@ -204,7 +204,7 @@ TmsDialog::TmsDialog(QWidget *parent) :
 
     m_LogXpos = 0;
     m_imgBackGround.load(":/images/background.png");
-    if(m_imgLog.load("/app/logo/logo.png") == false)
+    if(m_imgLog.load("/data/.logo/logo.png") == false)
     {
         qDebug() << "No logo file....";
     }
