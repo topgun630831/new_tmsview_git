@@ -14,6 +14,9 @@ UsbMenuDialog::UsbMenuDialog(QWidget *parent) :
 {
     ui->setupUi(this);
 
+    bUnstoring = false;
+    bSetup = false;
+
     const QRect screen = QApplication::desktop()->screenGeometry();
     this->move( screen.center() - this->rect().center() );
 
