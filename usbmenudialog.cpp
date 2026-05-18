@@ -3,6 +3,7 @@
 #include <QPixmap>
 #include <QDesktopWidget>
 #include <QFile>
+#include <QDir>
 
 #include "usbmenudialog.h"
 #include "ui_usbmenudialog.h"
@@ -68,6 +69,13 @@ void UsbMenuDialog::on_Setup_clicked()
 
 void UsbMenuDialog::on_Logo_copy_clicked()
 {
+    QString path = "/data/.logo";
+    QDir dir(path);
+
+    if (!dir.exists()) {
+        dir.mkpath(".");
+    }
+
     QString sourcePath = "/app/wwwroot/tmp/usbdisk/logo.png";
     QString destPath = "/data/.logo/logo.png";
 
