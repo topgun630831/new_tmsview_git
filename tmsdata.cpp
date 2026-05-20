@@ -1513,7 +1513,7 @@ void TmsData::on_table5Min_pressed(const QModelIndex &index)
 void TmsData::on_table10Sec_pressed(const QModelIndex &index)
 {
     nFile = 1;
-    ui->stackedWidget->setCurrentIndex(5);
+    //ui->stackedWidget->setCurrentIndex(5);
     QList<QTableWidgetItem *> list = ui->table5Min->selectedItems();
     for(int i = 0; i < list.length(); i++)
         list[i]->setSelected(false);

@@ -50,6 +50,11 @@ QCheckBox::indicator:unchecked:disabled {
      <height>70</height>
     </rect>
    </property>
+   <property name="font">
+    <font>
+     <pointsize>16</pointsize>
+    </font>
+   </property>
    <property name="text">
     <string>선택</string>
    </property>
@@ -62,6 +67,11 @@ QCheckBox::indicator:unchecked:disabled {
      <width>441</width>
      <height>70</height>
     </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>16</pointsize>
+    </font>
    </property>
    <property name="text">
     <string>Not Selected</string>
@@ -78,6 +88,11 @@ QCheckBox::indicator:unchecked:disabled {
      <width>300</width>
      <height>70</height>
     </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>16</pointsize>
+    </font>
    </property>
    <property name="text">
     <string>감시시작</string>
@@ -107,6 +122,11 @@ QCheckBox::indicator:unchecked:disabled {
      <width>300</width>
      <height>70</height>
     </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>16</pointsize>
+    </font>
    </property>
    <property name="text">
     <string>닫기</string>
@@ -219,6 +239,11 @@ QCheckBox::indicator:unchecked:disabled {
       <height>50</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
+    </property>
     <property name="text">
      <string>Write</string>
     </property>
@@ -234,6 +259,11 @@ QCheckBox::indicator:unchecked:disabled {
       <width>150</width>
       <height>50</height>
      </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
     </property>
     <property name="text">
      <string>Read Error</string>
@@ -251,6 +281,11 @@ QCheckBox::indicator:unchecked:disabled {
       <height>50</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
+    </property>
     <property name="text">
      <string>Connect Count</string>
     </property>
@@ -266,6 +301,11 @@ QCheckBox::indicator:unchecked:disabled {
       <width>160</width>
       <height>50</height>
      </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
     </property>
     <property name="text">
      <string>연속 Error</string>
@@ -283,6 +323,11 @@ QCheckBox::indicator:unchecked:disabled {
       <height>50</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
+    </property>
     <property name="text">
      <string>Write Error</string>
     </property>
@@ -298,6 +343,11 @@ QCheckBox::indicator:unchecked:disabled {
       <width>80</width>
       <height>50</height>
      </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
     </property>
     <property name="text">
      <string>Read</string>
@@ -315,6 +365,11 @@ QCheckBox::indicator:unchecked:disabled {
       <height>50</height>
      </rect>
     </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
+    </property>
     <property name="text">
      <string>Write Byte</string>
     </property>
@@ -330,6 +385,11 @@ QCheckBox::indicator:unchecked:disabled {
       <width>160</width>
       <height>50</height>
      </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>16</pointsize>
+     </font>
     </property>
     <property name="text">
      <string>Read Byte</string>
@@ -454,6 +514,11 @@ QCheckBox::indicator:unchecked:disabled {
      <width>300</width>
      <height>70</height>
     </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>16</pointsize>
+    </font>
    </property>
    <property name="text">
     <string>Reset</string>

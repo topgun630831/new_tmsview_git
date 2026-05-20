@@ -474,7 +474,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -676,7 +676,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -753,11 +753,11 @@ QScrollBar:horizontal {
    <property name="font">
     <font>
      <family>나눔고딕코딩</family>
-     <pointsize>12</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="currentIndex">
-    <number>3</number>
+    <number>6</number>
    </property>
    <widget class="QWidget" name="AllHour">
     <widget class="QLabel" name="labelPage_4">
@@ -1265,6 +1265,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>&gt;</string>
      </property>
@@ -1514,6 +1519,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>&lt;</string>
      </property>
@@ -1704,6 +1714,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>+1일</string>
@@ -1898,7 +1913,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -2092,6 +2107,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>-1일</string>
      </property>
@@ -2204,7 +2224,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="alignment">
@@ -2397,6 +2417,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>-1시간</string>
      </property>
@@ -2509,7 +2534,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="alignment">
@@ -2973,7 +2998,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -3219,6 +3244,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>+1시간</string>
@@ -3524,6 +3554,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>&lt;</string>
      </property>
@@ -3714,6 +3749,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>&gt;</string>
@@ -3907,6 +3947,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>+1시간</string>
@@ -4265,7 +4310,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="alignment">
@@ -4379,7 +4424,7 @@ QScrollBar:horizontal {
      <property name="font">
       <font>
        <family>나눔고딕코딩</family>
-       <pointsize>14</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="maxVisibleItems">
@@ -4643,6 +4688,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>-1시간</string>
      </property>
@@ -4836,7 +4886,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -5088,6 +5138,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>&lt;</string>
      </property>
@@ -5278,6 +5333,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>&gt;</string>
@@ -5472,6 +5532,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>-1시간</string>
      </property>
@@ -5584,7 +5649,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="alignment">
@@ -5605,7 +5670,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -5624,7 +5689,7 @@ QScrollBar:horizontal {
      <property name="font">
       <font>
        <family>나눔고딕코딩</family>
-       <pointsize>14</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="maxVisibleItems">
@@ -6132,6 +6197,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>&gt;</string>
      </property>
@@ -6322,6 +6392,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>+1시간</string>
@@ -6516,7 +6591,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -6817,6 +6892,11 @@ QScrollBar:horizontal {
        </disabled>
       </palette>
      </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
+     </property>
      <property name="text">
       <string>&lt;</string>
      </property>
@@ -7068,7 +7148,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -7411,7 +7491,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -7604,6 +7684,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>-1일</string>
@@ -7853,6 +7938,11 @@ QScrollBar:horizontal {
         </colorrole>
        </disabled>
       </palette>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>16</pointsize>
+      </font>
      </property>
      <property name="text">
       <string>+1일</string>
@@ -8283,7 +8373,7 @@ QScrollBar:horizontal {
      </property>
      <property name="font">
       <font>
-       <pointsize>12</pointsize>
+       <pointsize>16</pointsize>
       </font>
      </property>
      <property name="text">
@@ -9274,7 +9364,7 @@ QScrollBar:horizontal {
       </property>
       <property name="font">
        <font>
-        <pointsize>12</pointsize>
+        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="alignment">
@@ -9467,7 +9557,7 @@ QScrollBar:horizontal {
       </property>
       <property name="font">
        <font>
-        <pointsize>12</pointsize>
+        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -9773,7 +9863,7 @@ QScrollBar:horizontal {
       </property>
       <property name="font">
        <font>
-        <pointsize>12</pointsize>
+        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -9888,7 +9978,7 @@ QScrollBar:horizontal {
       </property>
       <property name="font">
        <font>
-        <pointsize>12</pointsize>
+        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="alignment">
@@ -10081,7 +10171,7 @@ QScrollBar:horizontal {
       </property>
       <property name="font">
        <font>
-        <pointsize>12</pointsize>
+        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -10332,7 +10422,7 @@ QScrollBar:horizontal {
       </property>
       <property name="font">
        <font>
-        <pointsize>12</pointsize>
+        <pointsize>16</pointsize>
        </font>
       </property>
       <property name="text">
@@ -10531,7 +10621,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -10736,7 +10826,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -10938,7 +11028,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -11140,7 +11230,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -11456,7 +11546,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -11664,7 +11754,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
@@ -11866,7 +11956,7 @@ QScrollBar:horizontal {
    </property>
    <property name="font">
     <font>
-     <pointsize>14</pointsize>
+     <pointsize>16</pointsize>
     </font>
    </property>
    <property name="text">
