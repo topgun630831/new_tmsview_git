@@ -42,6 +42,7 @@ signals:
 private slots:
     void handleFileChanged(const QString&);
     void handleFileChanged2(const QString&);
+    void handleFileChanged3(const QString&);
 //    void on_sysinfoBtn_clicked();
     void on_historyBtn_clicked();
     void on_commBtn_clicked();
@@ -87,7 +88,9 @@ private:
     QMap<QString, int>  CommTagIndexMap;
     QFileSystemWatcher  m_watcher;
     QFileSystemWatcher  m_watcher2;
+    QFileSystemWatcher  m_watcherNtfs;
     bool                m_bUsbReady;
+    bool                m_bNtfsFail;
     QStringList         MsgList;
     QString             OldMessage;
     CTag                *mpCheckTag[9];

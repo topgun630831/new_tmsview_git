@@ -425,13 +425,17 @@ TmsDialog::TmsDialog(QWidget *parent) :
 //    EquipStsTagIndexMap["SAM00_EQUIP_STS"] = 6;
     EquipStsTagIndexMap["FLW01_EQUIP_STS"] = 7;
 
+    m_bNtfsFail = false;
     if(QDir("/app/wwwroot/tmp/usbdisk").exists())
         m_bUsbReady = true;
     else
         m_bUsbReady = false;
     m_watcher.addPath("/app/wwwroot/tmp/");
-    connect(&m_watcher, SIGNAL(directoryChanged(const QString&)),
-                     this, SLOT(handleFileChanged(const QString&)));
+    m_watcherNtfs.addPath("/tmp/");
+//    connect(&m_watcher, SIGNAL(directoryChanged(const QString&)),
+//                     this, SLOT(handleFileChanged(const QString&)));
+    connect(&m_watcherNtfs, SIGNAL(directoryChanged(const QString&)),
+                     this, SLOT(handleFileChanged3(const QString&)));
     if(QFile("/tmp/__MOUSECURSOR_ON__").exists())
     {
         gApp->setOverrideCursor(Qt::PointingHandCursor);
@@ -1414,6 +1418,23 @@ void TmsDialog::handleFileChanged(const QString&)
 {
     if(QDir("/app/wwwroot/tmp/usbdisk").exists())
     {
+        if(QFile("/tmp/__usb_mountfail__").exists())
+        {
+            QString msg = "USB 마운트에 실패했습니다.";
+            CInfomationDialog dlg(msg);
+            dlg.exec();
+            m_bUsbReady = false;
+            return;
+        }
+        if(m_bNtfsFail == true || QFile("/tmp/__usb_ntfs__").exists())
+        {
+            QString msg = "NTFS 파일 시스템은 지원하지 않습니다.";
+            CInfomationDialog dlg(msg);
+            dlg.exec();
+            m_bUsbReady = false;
+            return;
+        }
+
 //        if(m_bUsbReady == false)
         {
             CInfomationDialog dlg("USB 메모리가 준비되었습니다");
@@ -1448,6 +1469,57 @@ void TmsDialog::handleFileChanged(const QString&)
         m_bUsbReady = false;
 }
 
+void TmsDialog::handleFileChanged3(const QString&)
+{
+    if(QFile("/tmp/__usb_mountfail__").exists())
+    {
+        QString msg = "USB 마운트에 실패했습니다.";
+        CInfomationDialog dlg(msg);
+        dlg.exec();
+        m_bUsbReady = false;
+        return;
+    }
+    if(QFile("/tmp/__usb_ntfs__").exists())
+    {
+        QString msg = "NTFS 파일 시스템은 지원하지 않습니다.";
+        CInfomationDialog dlg(msg);
+        dlg.exec();
+        m_bUsbReady = false;
+        return;
+    }
+
+    if(QFile("/tmp/__usb_mountsuccess__").exists())
+    {
+        CInfomationDialog dlg("USB 메모리가 준비되었습니다");
+        dlg.exec();
+        m_bUsbReady = true;
+        if(QFile("/app/wwwroot/tmp/usbdisk/__bestec_menu__").exists())
+        {
+            UsbMenuDialog dlg;
+            if(dlg.exec() == QDialog::Accepted)
+            {
+                if(dlg.bUnstoring == true)
+                {
+                    system("/etc/scripts/stop");
+                    system("rm -r /data/*");
+                    system("rm /tmp/share.db");
+                    system("/dot/dotnet /app/monitor2.dll clearinstalldate");
+                    system("sync");
+                    CInfomationDialog mDlg("출고상태 만들기를 완료하였습니다");
+                    mDlg.exec();
+                }
+                else
+                if(dlg.bSetup == true)
+                {
+                    CNetworkSetup dlg(false);
+                    dlg.exec();
+                }
+            }
+        }
+    }
+    else
+        m_bUsbReady = false;
+}
 void TmsDialog::on_MsgList_clicked(const QModelIndex &)
 {
     if(MsgList.size())
