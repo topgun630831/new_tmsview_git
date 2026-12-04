@@ -255,7 +255,7 @@ TmsData::TmsData(QWidget *parent) :
     mPageIndex = 1;
     ui->stackedWidget->setCurrentIndex(mPageIndex);
 
-    m_watcher.addPath("/app/wwwroot/tmp/");
+    m_watcher.addPath("/tmp/");
     connect(&m_watcher, SIGNAL(directoryChanged(const QString&)),
                      this, SLOT(handleFileChanged(const QString&)));
     buttonEnable();
@@ -521,10 +521,11 @@ void TmsData::handleFileChanged(const QString& )
 
 void TmsData::buttonEnable()
 {
-    if(QDir("/app/wwwroot/tmp/usbdisk").exists() == false)
-        ui->btnUsb->setEnabled(false);
-    else
+//    if(QDir("/app/wwwroot/tmp/usbdisk").exists() == false)
+    if(QFile("/tmp/__usb_mountsuccess__").exists())
         ui->btnUsb->setEnabled(true);
+    else
+        ui->btnUsb->setEnabled(false);
 }
 
 void TmsData::on_btnUsb_clicked()
