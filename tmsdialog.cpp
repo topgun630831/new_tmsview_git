@@ -1481,7 +1481,7 @@ void TmsDialog::handleFileChanged3(const QString&)
     }
     if(QFile("/tmp/__usb_ntfs__").exists())
     {
-        QString msg = "NTFS 파일 시스템은 지원하지 않습니다.";
+        QString msg = "NTFS 파일 시스템은 지원하지 않습니다.\n exFAT 파일시스템으로 포맷하여 사용 하십시요.";
         CInfomationDialog dlg(msg);
         dlg.exec();
         m_bUsbReady = false;
